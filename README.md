@@ -7,6 +7,17 @@
 | 主题 | 技能 | 用途 |
 | --- | --- | --- |
 | 股票与期货 | [金融交易日志](stock/financial-trading-journal/SKILL.md) | 用本地 Markdown 记录交易、查看各标的仓位，并从已平交易中提炼可复用的经验。 |
+| 软件工程 | [业务分析与台账](engineering/jess-business-design/SKILL.md) | 根据代码核实当前业务流程、状态和缺口。需要维护台账时，将业务域清单接到目标项目的资料目录。 |
+| 软件工程 | [顶层设计](engineering/design-plan/SKILL.md) | 比较方案取舍，明确系统边界、主要职责和协作关系。 |
+| 软件工程 | [编码实施规划](engineering/coding-plan/SKILL.md) | 将已定设计或明确需求拆成实施步骤、影响范围与验收场景。 |
+| 软件工程 | [后端日志设计](engineering/backend-logging/SKILL.md) | 为接口、第三方调用和资金状态变化选择记录时点、级别与脱敏字段，结合项目日志约定使用。 |
+| 软件工程 | [测试用例设计](engineering/writing-test/SKILL.md) | 核对已有断言，决定哪些行为需要单元或集成测试，附 Java / Spring 示例。 |
+| 软件工程 | [测试执行](engineering/execution-test/SKILL.md) | 定向运行新增或修正的用例，复现缺陷，并按变更影响选择回归测试、核对执行结果。 |
+| 软件工程 | [工程规范验证](engineering/jess-verification/SKILL.md) | 针对一条工程规范或行为要求，找到目标项目的检查入口，判断现有证据能证明什么。 |
+| Agent 工具 | [项目技能编写](agent/project-skill-creator/SKILL.md) | 组织可迁移的技能包，区分随包分发的规则、模板和使用时产生的项目资料。 |
+| Agent 工具 | [AGENTS.md 条目评审](agent/jess-agents-md-builder/SKILL.md) | 逐条判断项目约定是否值得长期保留，确定作用范围，发现重复或冲突。 |
+| 资料调研 | [信源核验与案例采纳](research/jess-search-adoption/SKILL.md) | 追溯原始材料，交叉验证关键主张，说明哪些案例及结论适用于当前问题。 |
+| 摄影 | [实拍构图指导](photography/photography-composition-coach/SKILL.md) | 根据现场图或成片给出机位、取景和人物站位建议，再结合拍摄意图调整参数与调色。 |
 
 ## 使用金融交易日志
 
