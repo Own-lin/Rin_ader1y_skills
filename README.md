@@ -17,7 +17,7 @@
 | Agent 工具 | [项目技能编写](agent/project-skill-creator/SKILL.md) | 组织可迁移的技能包，区分随包分发的规则、模板和使用时产生的项目资料。 |
 | Agent 工具 | [AGENTS.md 条目评审](agent/jess-agents-md-builder/SKILL.md) | 逐条判断项目约定是否值得长期保留，确定作用范围，发现重复或冲突。 |
 | 资料调研 | [信源核验与案例采纳](research/jess-search-adoption/SKILL.md) | 追溯原始材料，交叉验证关键主张，说明哪些案例及结论适用于当前问题。 |
-| 摄影 | [实拍构图指导](photography/photography-composition-coach/SKILL.md) | 根据现场图或成片给出机位、取景和人物站位建议，再结合拍摄意图调整参数与调色。 |
+| 摄影 | [实拍构图指导](photography/photography-composition-coach/SKILL.md) | 按场景指导人像、风景与美食取景，涵盖单盘摆盘、食物切面、整桌搭配和用餐动作，支持拍前指导与成片点评。 |
 
 ## 使用金融交易日志
 
