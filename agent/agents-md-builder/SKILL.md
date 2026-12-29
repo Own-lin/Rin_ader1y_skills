@@ -1,5 +1,5 @@
 ---
-name: jess-agents-md-builder
+name: agents-md-builder
 description: "Use when 准备新增、修改或初始化项目 AGENTS.md，或有人提议将规则、经验、资料入口加入 AGENTS.md 时。"
 ---
 

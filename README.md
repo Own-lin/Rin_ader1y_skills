@@ -7,16 +7,18 @@
 | 主题 | 技能 | 用途 |
 | --- | --- | --- |
 | 股票与期货 | [金融交易日志](stock/financial-trading-journal/SKILL.md) | 用本地 Markdown 记录交易、查看各标的仓位，并从已平交易中提炼可复用的经验。 |
-| 软件工程 | [业务分析与台账](engineering/jess-business-design/SKILL.md) | 按可观察的业务结果拆分需求，核对代码现状，区分历史计划、已实现行为与验证边界。 |
+| 软件工程 | [业务分析与台账](engineering/business-design/SKILL.md) | 按可观察的业务结果拆分需求，核对代码现状，区分历史计划、已实现行为与验证边界。 |
 | 软件工程 | [顶层设计](engineering/design-plan/SKILL.md) | 会话概括流程变化、职责和待选取舍，链接到详细设计的范围与协作关系。 |
 | 软件工程 | [编码实施规划](engineering/coding-plan/SKILL.md) | 会话说明核心改法和风险，详版按业务结果列出实现依据、保留行为和验收反例。 |
+| 软件工程 | [开发工作流](engineering/coding-workflow/SKILL.md) | 按业务结果交接计划、实现、独立验证与审查，按当前 Git 快照核对阶段证据，支持中断恢复。 |
+| 软件工程 | [独立代码审查](engineering/review/SKILL.md) | 审查分支、修复和实际合并结果，按四项模板列出期望、实际与证据缺口。附 [Claude Code 与 Codex 接入说明](engineering/review/README.md)。 |
 | 软件工程 | [后端日志设计](engineering/backend-logging/SKILL.md) | 为接口、第三方调用和资金状态变化选择记录时点、级别与脱敏字段，结合项目日志约定使用。 |
 | 软件工程 | [测试用例设计](engineering/writing-test/SKILL.md) | 核对已有断言，决定哪些行为需要单元或集成测试，附 Java / Spring 示例。 |
 | 软件工程 | [测试执行](engineering/execution-test/SKILL.md) | 定向运行新增或修正的用例，复现缺陷，并按变更影响选择回归测试、核对执行结果。 |
-| 软件工程 | [工程规范验证](engineering/jess-verification/SKILL.md) | 针对一条工程规范或行为要求，找到目标项目的检查入口，判断现有证据能证明什么。 |
+| 软件工程 | [工程规范验证](engineering/verification/SKILL.md) | 针对一条工程规范或行为要求，找到目标项目的检查入口，判断现有证据能证明什么。 |
 | Agent 工具 | [项目技能编写](agent/project-skill-creator/SKILL.md) | 组织可迁移的技能包，区分随包分发的规则、模板和使用时产生的项目资料。 |
-| Agent 工具 | [AGENTS.md 条目评审](agent/jess-agents-md-builder/SKILL.md) | 逐条判断项目约定是否值得长期保留，确定作用范围，发现重复或冲突。 |
-| 资料调研 | [信源核验与案例采纳](research/jess-search-adoption/SKILL.md) | 追溯原始材料，交叉验证关键主张，说明哪些案例及结论适用于当前问题。 |
+| Agent 工具 | [AGENTS.md 条目评审](agent/agents-md-builder/SKILL.md) | 逐条判断项目约定是否值得长期保留，确定作用范围，发现重复或冲突。 |
+| 资料调研 | [信源核验与案例采纳](research/search-adoption/SKILL.md) | 追溯原始材料，交叉验证关键主张，说明哪些案例及结论适用于当前问题。 |
 | 摄影 | [实拍构图指导](photography/photography-composition-coach/SKILL.md) | 按场景指导人像、风景与美食取景，涵盖单盘摆盘、食物切面、整桌搭配和用餐动作，支持拍前指导与成片点评。 |
 
 ## 使用金融交易日志

@@ -1,5 +1,5 @@
 ---
-name: jess-business-design
+name: business-design
 description: "Use when 接到业务需求、流程改造或方案评估，需要核实已有业务行为，或用户要求建立、核对、维护业务域清单与台账时。"
 ---
 

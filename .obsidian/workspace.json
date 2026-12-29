@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "agent/jess-agents-md-builder/SKILL.md",
+                "file": "agent/agents-md-builder/SKILL.md",
                 "mode": "source",
                 "source": false
               },
@@ -194,12 +194,12 @@
     "engineering/execution-test/references/java-spring.md",
     "engineering/execution-test/references/execution-selection.md",
     "engineering/execution-test/SKILL.md",
-    "engineering/jess-business-design/references/workflow.md",
-    "engineering/jess-business-design/references/catalog-maintenance.md",
-    "engineering/jess-business-design/references/catalog-initialization.md",
-    "engineering/jess-business-design/references/catalog-format.md",
-    "engineering/jess-business-design/SKILL.md",
-    "engineering/jess-verification/SKILL.md",
+    "engineering/business-design/references/workflow.md",
+    "engineering/business-design/references/catalog-maintenance.md",
+    "engineering/business-design/references/catalog-initialization.md",
+    "engineering/business-design/references/catalog-format.md",
+    "engineering/business-design/SKILL.md",
+    "engineering/verification/SKILL.md",
     "AGENTS.md",
     "stock/financial-trading-journal/SKILL.md",
     "stock/financial-trading-journal/references/test-cases.md",

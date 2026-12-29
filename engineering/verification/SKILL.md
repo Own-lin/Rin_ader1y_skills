@@ -1,5 +1,5 @@
 ---
-name: jess-verification
+name: verification
 description: "Use when 需要校验代码、配置或变更是否符合项目工程规范，验证明确的行为契约，解读相关检查结果，或新增、扩展、迁移规范校验规则时。"
 ---
 
